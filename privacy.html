@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Mirro</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 20px;
+      line-height: 1.7;
+    }
+    h1 { font-size: 28px; margin: 0 0 6px; }
+    h2 { font-size: 18px; margin: 26px 0 8px; }
+    .meta { opacity: .75; font-size: 14px; margin-bottom: 24px; }
+    ul { padding-left: 20px; }
+    li { margin: 6px 0; }
+    footer {
+      margin-top: 40px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(128,128,128,.25);
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy / 隐私权政策</h1>
+  <p class="meta">Application: Mirro (Desktop App) · Last updated: December 21, 2026</p>
+
+  <h2>1. Overview / 概述</h2>
+  <p>
+    Mirro is a local-first desktop application. Mirro does <strong>not</strong> operate any central backend server, does <strong>not</strong> collect telemetry, and does <strong>not</strong> sell, share, or transmit your personal data to the developer or any third party.
+  </p>
+  <p>
+    Mirro 是一款纯本地优先的桌面应用，不运营任何中心化业务服务器，不采集遥测数据，也不会向开发者或任何第三方出售、共享或传输你的个人数据。
+  </p>
+
+  <h2>2. Google Account &amp; Drive Data Access / Google 账号与云盘数据访问</h2>
+  <p>When you choose to sign in with Google in Mirro, the app requests only the following non-sensitive scopes:</p>
+  <ul>
+    <li><code>openid</code>, <code>email</code>, <code>profile</code>: Used solely to display your account identity in the Mirro desktop UI and bind your sync space to your Google account ID (<code>sub</code>) so different accounts never mix data.</li>
+    <li><code>https://www.googleapis.com/auth/drive.file</code>: Used solely to create, read, and update Mirro's own sync files inside a dedicated <code>MirroSync/</code> folder in your personal Google Drive. Mirro cannot view, modify, or delete any other files in your Drive.</li>
+  </ul>
+
+  <h2>3. Data Storage &amp; Security / 数据存储与安全</h2>
+  <ul>
+    <li>OAuth tokens and optional end-to-end encryption keys are stored strictly on your local computer under <code>~/mirro-memory/.secrets/</code> (<code>0600</code> permissions on Unix) and are never uploaded to the cloud.</li>
+    <li>When end-to-end encryption is enabled, all synced event segments and media blobs are encrypted locally on your device using AES-256 before being uploaded directly from your device to your Google Drive.</li>
+    <li>All communication occurs directly between your desktop device and Google's official OAuth/Drive HTTPS endpoints.</li>
+  </ul>
+
+  <h2>4. Limited Use Disclosure / 受限使用声明</h2>
+  <p>
+    Mirro's use and transfer of information received from Google APIs will adhere to the
+    <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+    including the Limited Use requirements.
+  </p>
+
+  <h2>5. Data Deletion &amp; Revoking Access / 删除数据与撤销授权</h2>
+  <ul>
+    <li>You can sign out at any time in Mirro under <strong>Settings → General</strong>, which removes local OAuth tokens.</li>
+    <li>You can revoke Mirro's access anytime in your <a href="https://myaccount.google.com/permissions">Google Account Permissions</a>.</li>
+    <li>You can permanently delete all synced cloud data by removing the <code>MirroSync/</code> folder from your Google Drive.</li>
+  </ul>
+
+  <h2>6. Contact / 联系方式</h2>
+  <p>
+    If you have questions about this Privacy Policy, please open an issue at
+    <a href="https://github.com/timothyclawmini-design/mirro-release/issues">github.com/timothyclawmini-design/mirro-release/issues</a>.
+  </p>
+
+  <footer>
+    <a href="./index.html">← Back to Mirro Home / 返回首页</a>
+  </footer>
+</body>
+</html>
