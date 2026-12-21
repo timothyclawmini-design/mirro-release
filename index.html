@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mirro — Local-First Personal Memory Hub</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 20px;
+      line-height: 1.7;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(128,128,128,.35);
+      font-size: 12px;
+      margin-bottom: 12px;
+    }
+    h1 { font-size: 30px; margin: 0 0 8px; }
+    h2 { font-size: 19px; margin: 28px 0 10px; }
+    ul { padding-left: 20px; }
+    li { margin: 6px 0; }
+    footer {
+      margin-top: 40px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(128,128,128,.25);
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <span class="badge">Local-First Desktop App</span>
+  <h1>Mirro</h1>
+  <p>
+    Mirro is a local-first personal memory hub for macOS and Windows. It aggregates messages and sessions from your chosen sources into a local SQLite workspace, helps reduce forgotten follow-ups, and optionally syncs encrypted event segments across your own devices through your own Google Drive.
+  </p>
+  <p>
+    Mirro 是一款面向个人用户的本地优先记忆中枢桌面应用（macOS / Windows），用于汇聚多源信息、减少遗漏，并可选通过你本人的 Google Drive 在多台设备之间加密同步采集数据。
+  </p>
+
+  <h2>Core Features / 核心功能</h2>
+  <ul>
+    <li><strong>Local-first storage</strong>: Events, search indexes, and knowledge cards remain on your own machine.</li>
+    <li><strong>Multi-device Google Drive sync</strong>: Uses Google OAuth 2.0 (<code>openid</code>, <code>email</code>, <code>profile</code>, and <code>drive.file</code>) to sync only files created by Mirro inside your <code>MirroSync/</code> folder.</li>
+    <li><strong>Optional end-to-end encryption</strong>: Protect synced segments and media locally with AES-256 before uploading to Google Drive.</li>
+  </ul>
+
+  <h2>Google API Scopes Used / 申请的权限</h2>
+  <ul>
+    <li><code>openid</code>, <code>email</code>, <code>profile</code> — Identify your Google account inside the Mirro desktop app and prevent mixing workspaces across different accounts.</li>
+    <li><code>https://www.googleapis.com/auth/drive.file</code> — Create, read, and update only Mirro's own sync files inside your Google Drive. Mirro cannot access any other files in your Google Drive.</li>
+  </ul>
+
+  <footer>
+    <a href="./privacy.html">Privacy Policy / 隐私权政策</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/timothyclawmini-design/mirro-release">GitHub Repository</a>
+  </footer>
+</body>
+</html>
